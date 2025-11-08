@@ -1,0 +1,4 @@
+venv
+.env
+__pychche__/
+*.__pychche__
